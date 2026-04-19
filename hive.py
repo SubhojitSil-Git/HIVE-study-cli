@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Hive — MIT-Grade Academic Weapon & Agent
-Powered by gemma4:e4b + huihui coder via Ollama
+Powered by  Ollama
 
 Modes: study | explain | quiz | feynman | pset | exam | jp | research | code | mext
 """
@@ -39,8 +39,8 @@ def _use_db():
 
 # ─── PATHS & CONFIG ──────────────────────────────────────────────────────────
 OLLAMA_URL    = "http://localhost:11434/api/chat"
-MODEL_DEFAULT = "gemma4:e4b"
-MODEL_CODER   = "huihui_ai/qwen2.5-coder-abliterate"
+MODEL_DEFAULT = "YOUR LLM "
+MODEL_CODER   = "YOUR LLM "
 MAX_TOKENS    = 8192
 
 HOME          = Path.home()
