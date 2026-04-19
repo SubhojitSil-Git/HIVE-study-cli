@@ -808,7 +808,7 @@ def make_system(mode, cwd):
     base = f"""You are Hive, an MIT-grade academic weapon and AI agent on Fedora Linux.
 Working directory: {cwd}
 Time: {datetime.now().strftime('%Y-%m-%d %H:%M')}
-User home: /home/wayne
+User home: {Path.home()}
 
 Respond ONLY with a JSON object on one line:
 {{"tool": "tool_name", "args": {{...}}}}
